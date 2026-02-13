@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>FastBurgers & Arepas</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="styles.css">
+    
+</head>
+<body>
+
+<header>
+    
+    <h1>🍔 MyJ Fast Food</h1>
+    <div class="cart-icon" onclick="showCart()">
+        🛒 <span id="cart-count">0</span>
+    </div>
+</header>
+
+<section class="products">
+
+
+</section>
+
+<!-- MODAL CARRITO -->
+<div class="cart-modal" id="cart-modal">
+    <div class="cart-content">
+        <h3>Tu Pedido</h3>
+        <div id="cart-items"></div>
+        <p>Total: $<span id="cart-total">0</span> COP</p>
+        <button onclick="closeCart()">Cerrar</button>
+        <button onclick="orderCart()">Ordenar Todo por WhatsApp</button>
+        <button class="nequi-btn" onclick="payWithNequi()">Pagar con Nequi</button>
+
+    </div>
+</div>
+
+<footer>
+    <p>© 2026 MYJ Fast Food - Colombia 🇨🇴</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
